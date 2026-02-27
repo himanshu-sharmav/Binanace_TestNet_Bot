@@ -1,10 +1,10 @@
-2025-10-03 23:56:35,532 - src.bot - INFO - ============================================================
-2025-10-03 23:56:35,532 - src.bot - INFO - Initializing Binance Futures Trading Bot
-2025-10-03 23:56:35,532 - src.bot - INFO - ============================================================
-2025-10-03 23:56:35,848 - src.bot - INFO - Bot initialized in TESTNET mode
-2025-10-03 23:56:35,849 - src.orders - INFO - OrderManager initialized
-2025-10-03 23:56:36,228 - src.bot - ERROR - ✗ API Connection failed: APIError(code=-2014): API-key format invalid.
-2025-10-03 23:56:36,228 - __main__ - ERROR - Initialization failed: APIError(code=-2014): API-key format invalid.
+2026-02-27 23:56:35,532 - src.bot - INFO - ============================================================
+2026-02-27 23:56:35,532 - src.bot - INFO - Initializing Binance Futures Trading Bot
+2026-02-27 23:56:35,532 - src.bot - INFO - ============================================================
+2026-02-27 23:56:35,848 - src.bot - INFO - Bot initialized in TESTNET mode
+2026-02-27 23:56:35,849 - src.orders - INFO - OrderManager initialized
+2026-02-27 23:56:36,228 - src.bot - ERROR - ✗ API Connection failed: APIError(code=-2014): API-key format invalid.
+2026-02-27 23:56:36,228 - __main__ - ERROR - Initialization failed: APIError(code=-2014): API-key format invalid.
 Traceback (most recent call last):
   File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/main.py", line 65, in main
     bot = TradingBot()
@@ -25,23 +25,23 @@ Traceback (most recent call last):
   File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/.venv/lib/python3.13/site-packages/binance/client.py", line 98, in _handle_response
     raise BinanceAPIException(response, response.status_code, response.text)
 binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
-2025-10-03 23:57:27,904 - src.bot - INFO - ============================================================
-2025-10-03 23:57:27,904 - src.bot - INFO - Initializing Binance Futures Trading Bot
-2025-10-03 23:57:27,904 - src.bot - INFO - ============================================================
-2025-10-03 23:57:28,154 - src.bot - INFO - Bot initialized in TESTNET mode
-2025-10-03 23:57:28,155 - src.orders - INFO - OrderManager initialized
-2025-10-03 23:57:28,416 - src.bot - INFO - ✓ Connection validated successfully
-2025-10-03 23:57:28,416 - src.bot - INFO - ✓ Account Balance: 5000.00000000 USDT
-2025-10-03 23:57:28,417 - src.bot - INFO - ============================================================
-2025-10-03 23:58:05,531 - src.bot - INFO - Current price for BTCUSDT: $122,510.30
-2025-10-03 23:58:24,508 - src.bot - INFO - Setting leverage to 2x for BTCUSDT
-2025-10-03 23:58:24,676 - src.bot - INFO - ✓ Leverage set to 2x for BTCUSDT
-2025-10-03 23:58:48,530 - src.orders - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
-2025-10-03 23:58:48,739 - src.orders - INFO - ✓ Market order executed - Order ID: 5687391056
-2025-10-03 23:59:09,239 - src.orders - INFO - Placing MARKET order: BUY 0.01 BTCUSDT
-2025-10-03 23:59:09,425 - src.orders - INFO - ✓ Market order executed - Order ID: 5687391177
-2025-10-03 23:59:36,880 - src.orders - ERROR - Failed to get order status: APIError(code=-2013): Order does not exist.
-2025-10-03 23:59:36,882 - __main__ - ERROR - Operation failed: APIError(code=-2013): Order does not exist.
+2026-02-27 23:57:27,904 - src.bot - INFO - ============================================================
+2026-02-27 23:57:27,904 - src.bot - INFO - Initializing Binance Futures Trading Bot
+2026-02-27 23:57:27,904 - src.bot - INFO - ============================================================
+2026-02-27 23:57:28,154 - src.bot - INFO - Bot initialized in TESTNET mode
+2026-02-27 23:57:28,155 - src.orders - INFO - OrderManager initialized
+2026-02-27 23:57:28,416 - src.bot - INFO - ✓ Connection validated successfully
+2026-02-27 23:57:28,416 - src.bot - INFO - ✓ Account Balance: 5000.00000000 USDT
+2026-02-27 23:57:28,417 - src.bot - INFO - ============================================================
+2026-02-27 23:58:05,531 - src.bot - INFO - Current price for BTCUSDT: $122,510.30
+2026-02-27 23:58:24,508 - src.bot - INFO - Setting leverage to 2x for BTCUSDT
+2026-02-27 23:58:24,676 - src.bot - INFO - ✓ Leverage set to 2x for BTCUSDT
+2026-02-27 23:58:48,530 - src.orders - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-27 23:58:48,739 - src.orders - INFO - ✓ Market order executed - Order ID: 5687391056
+2026-02-27 23:59:09,239 - src.orders - INFO - Placing MARKET order: BUY 0.01 BTCUSDT
+2026-02-27 23:59:09,425 - src.orders - INFO - ✓ Market order executed - Order ID: 5687391177
+2026-02-27 23:59:36,880 - src.orders - ERROR - Failed to get order status: APIError(code=-2013): Order does not exist.
+2026-02-27 23:59:36,882 - __main__ - ERROR - Operation failed: APIError(code=-2013): Order does not exist.
 Traceback (most recent call last):
   File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/main.py", line 161, in main
     order = bot.get_order_status(symbol, order_id)
@@ -65,42 +65,15 @@ Traceback (most recent call last):
   File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/.venv/lib/python3.13/site-packages/binance/client.py", line 98, in _handle_response
     raise BinanceAPIException(response, response.status_code, response.text)
 binance.exceptions.BinanceAPIException: APIError(code=-2013): Order does not exist.
-2025-10-03 23:59:42,441 - __main__ - ERROR - Operation failed: 'unrealizedProfit'
+2026-02-27 23:59:42,441 - __main__ - ERROR - Operation failed: 'unrealizedProfit'
 Traceback (most recent call last):
   File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/main.py", line 192, in main
     print(f"Unrealized PnL: ${pos['unrealizedProfit']}")
                               ~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: 'unrealizedProfit'
-2025-10-03 23:59:46,579 - __main__ - ERROR - Operation failed: 'unrealizedProfit'
+2026-02-27 23:59:46,579 - __main__ - ERROR - Operation failed: 'unrealizedProfit'
 Traceback (most recent call last):
   File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/main.py", line 192, in main
     print(f"Unrealized PnL: ${pos['unrealizedProfit']}")
                               ~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: 'unrealizedProfit'
-2026-02-27 17:58:14,847 - src.bot - INFO - ============================================================
-2026-02-27 17:58:14,847 - src.bot - INFO - Initializing Binance Futures Trading Bot
-2026-02-27 17:58:14,847 - src.bot - INFO - ============================================================
-2026-02-27 17:58:15,495 - src.bot - INFO - Bot initialized in TESTNET mode
-2026-02-27 17:58:15,495 - src.orders - INFO - OrderManager initialized
-2026-02-27 17:58:16,315 - src.bot - ERROR - ✗ API Connection failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
-2026-02-27 17:58:16,316 - __main__ - ERROR - Initialization failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
-Traceback (most recent call last):
-  File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/main.py", line 65, in main
-    bot = TradingBot()
-  File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/src/bot.py", line 33, in __init__
-    self._validate_connection()
-    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/src/bot.py", line 38, in _validate_connection
-    account = self.client.futures_account()
-  File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/venv/lib/python3.14/site-packages/binance/client.py", line 7793, in futures_account
-    return self._request_futures_api("get", "account", True, 2, data=params)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/venv/lib/python3.14/site-packages/binance/client.py", line 126, in _request_futures_api
-    return self._request(method, uri, signed, force_params, **kwargs)
-           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/venv/lib/python3.14/site-packages/binance/client.py", line 89, in _request
-    return self._handle_response(self.response)
-           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
-  File "/Users/himanshusharma/Documents/projects/Binanace_TestNet_Bot/venv/lib/python3.14/site-packages/binance/client.py", line 98, in _handle_response
-    raise BinanceAPIException(response, response.status_code, response.text)
-binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
