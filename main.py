@@ -189,7 +189,7 @@ def main():
                             print(f"Position Amount: {pos['positionAmt']}")
                             print(f"Entry Price: ${pos['entryPrice']}")
                             print(f"Mark Price: ${pos['markPrice']}")
-                            print(f"Unrealized PnL: ${pos['unrealizedProfit']}")
+                            print(f"Unrealized PnL: ${pos.get('unrealizedProfit', '0.0')}")
                             print(f"Leverage: {pos['leverage']}x")
                             print("-" * 50)
                     
